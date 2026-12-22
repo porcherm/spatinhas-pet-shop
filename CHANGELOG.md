@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.3 — 22/12/2026
+
+- Cartões de serviço: a faixa lateral de 8 px (padrão "side-tab") foi trocada por sombra sólida deslocada, apontado pelo detector do Impeccable.
+
 ## 1.2.2 — 22/12/2026
 
 - Alvos de toque com no mínimo 44 px (links de texto, menu mobile, links e botões do rodapé, perguntas do FAQ).

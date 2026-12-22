@@ -1,6 +1,6 @@
 {
   "name": "spatinhas-pet-shop",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "description": "Demonstração comercial não oficial — Spatinhas Pet Shop e Adestramento",
   "scripts": {
     "test": "node tests.mjs",

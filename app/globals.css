@@ -938,7 +938,7 @@ figcaption {
 .spatinhas-hero .hero-inner { position: relative; }
 .spatinhas-hero .hero-description { color: var(--ink); }
 .spatinhas-hero .photo { clip-path: polygon(0 0, 100% 0, 100% 90%, 90% 100%, 0 100%); }
-.spatinhas .offer-card { border: 2px solid var(--ink); border-left-width: 8px; border-left-color: var(--primary); padding: 1.6rem; }
+.spatinhas .offer-card { border: 2px solid var(--ink); box-shadow: 6px 6px 0 var(--primary); padding: 1.6rem; }
 .spatinhas .offer-icon { background: var(--primary); color: #fff; }
 .spatinhas .offer-card .tag { color: var(--primary); font-weight: 800; text-transform: uppercase; letter-spacing: .1em; font-size: .72rem; }
 .spatinhas .split-story h2::after, .spatinhas .section-heading h2::after { content: ""; display: block; width: 120px; height: 24px; margin-top: .8rem; background: var(--patas) 0 center / 24px 24px repeat-x; }

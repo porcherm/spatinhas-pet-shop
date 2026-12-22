@@ -72,6 +72,10 @@ Verificação local do build (prefixo do GitHub Pages): lint, typecheck, build e
 
 Auditoria em 390 px: nenhum alvo interativo visível abaixo de 44 px e nenhum texto abaixo de 12 px. Verificação local do build (prefixo do GitHub Pages): lint, typecheck, build e npm test aprovados. Lighthouse local (Desempenho / Acessibilidade / Boas práticas / SEO): mobile 80 / 100 / 96 / 63; desktop 100 / 100 / 96 / 63. Esta versão ainda não foi testada no site publicado.
 
+### Detector Impeccable 1.2.3 — 22/12/2026
+
+O detector do Impeccable (app e components) não aponta mais ocorrências neste projeto. Verificação local: lint, typecheck, build e npm test aprovados; auditoria em 390 px sem alvos abaixo de 44 px. Esta versão ainda não foi testada no site publicado.
+
 ## Limitações
 
 - Auditoria WCAG manual, testes de teclado e leitor de tela e revisão visual de screenshots não foram executados. As notas do Lighthouse acima são automáticas e variam entre execuções.
