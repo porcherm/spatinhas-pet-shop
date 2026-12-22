@@ -940,3 +940,10 @@ footer .btn.btn-secondary:hover {
 .spatinhas h1, .spatinhas h2 { overflow-wrap: anywhere; }
 .hero-inner > *, .split-story > * { min-width: 0; }
 @media (max-width: 400px) { .spatinhas h1 { font-size: clamp(2rem, 9.6vw, 2.6rem); } }
+
+/* Polimento: rótulos pequenos em caixa normal, sem tracking largo (legibilidade) */
+.spatinhas .eyebrow, .spatinhas .tag, .spatinhas .offer-card .tag, .spatinhas .btn, .spatinhas nav a, .spatinhas summary, .spatinhas .offer-actions, .spatinhas .steps li::before {
+  text-transform: none;
+  letter-spacing: 0.01em;
+}
+.spatinhas .tag, .spatinhas .offer-card .tag, .spatinhas .eyebrow { font-size: 0.8125rem; }
