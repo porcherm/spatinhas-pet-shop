@@ -26,6 +26,14 @@ export default function Home() {
         </div>
       </section>
       <section className="section wrap">
+        <p className="eyebrow">Cuidado, companhia e aprendizado</p>
+        <h2>Mais do que uma loja: apoio para a rotina.</h2>
+        <p>
+          Consulte produtos, cuidados e adestramento e descubra qual caminho
+          faz sentido para o momento do seu pet.
+        </p>
+      </section>
+      <section className="section wrap">
         <Heading
           title="O que seu pet precisa?"
           description="Explore as categorias ou busque por uma opção."
